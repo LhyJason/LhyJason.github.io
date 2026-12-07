@@ -118,6 +118,8 @@
   .tag{font-size:.76rem;font-weight:600;color:var(--honey-deep);background:rgba(192,138,46,.12);padding:.25rem .55rem;border-radius:6px;}
   .card-link{font-weight:600;font-size:.92rem;text-decoration:none;}
   .card-link:hover{text-decoration:underline;}
+  .card.wip{border-style:dashed;}
+  .card-note{font-weight:600;font-size:.92rem;color:var(--ink-soft);}
 
   /* CV */
   .cv-highlights{list-style:none;margin:0;padding:0;max-width:64ch;}
@@ -356,7 +358,7 @@
       <span class="pub-venue">under&nbsp;review</span>
       <div class="pub-body">
         <h3>A Fairness-Aware Cross-Efficiency DEA Framework for Large-Scale Group Decision-Making</h3>
-        <p class="pub-meta"><span class="role">First author</span> · <span class="where">Decision Intelligence &amp; Data Analytics Group, Anhui University · advised by Prof. Feifei Jin · under revision</span></p>
+        <p class="pub-meta"><span class="role">Co-first author</span> · <span class="where">Decision Intelligence &amp; Data Analytics Group, Anhui University · advised by Prof. Feifei Jin · under revision</span></p>
         <p class="pub-desc">FSC-DEA combines Probabilistic Linguistic Term Sets, Fehr–Schmidt fairness preferences, and cross-efficiency DEA. An iterative consensus algorithm derives decision-maker weights from pairwise similarity, raising group consensus from 0.62 to 0.85 with rankings robust to the fairness parameters.</p>
       </div>
     </article>
@@ -382,6 +384,13 @@
         <p>Distills Elicitor's 32B belief updater and 70B judge into LoRA-fine-tuned Qwen3 students of 0.6B to 4B. With hypotheses frozen before any test data was read, the 1.7B updater is non-inferior to its teacher end to end on 48 held-out simulated users, serves 9.8× as many requests per second in a sixth of the memory, and runs the interactive demo on a 6 GB laptop GPU.</p>
         <a class="card-link" href="https://github.com/LhyJason/elicitor-distill" target="_blank" rel="noopener">View on GitHub →</a>
       </div>
+      <div class="card wip">
+        <h3>CrewDesk: One Desk for Several AI Coding Agents</h3>
+        <div class="yr">2026 · coming soon</div>
+        <div class="tags"><span class="tag">multi-agent</span><span class="tag">developer tools</span><span class="tag">Python</span></div>
+        <p>Puts the AI coding command-line tools a developer already uses into one group, where an AI dispatcher hands each step to the member best suited to it. Decisions that belong to the user stay with the user, and every step that changes files is snapshotted in git so it can be inspected and undone one step at a time. A standard-library Python engine with a local web interface and a command-line mode.</p>
+        <span class="card-note">In active development · not yet public</span>
+      </div>
       <div class="card">
         <h3>Serverless Market Data Pipeline on AWS</h3>
         <div class="yr">2026</div>
@@ -395,6 +404,13 @@
         <div class="tags"><span class="tag">MATLAB</span><span class="tag">optimization</span><span class="tag">PSO</span></div>
         <p>Modeled a solar power-tower heliostat field's optical efficiency (cosine, shadowing/blocking via a grid-matrix method, truncation) and optimized the layout with Particle Swarm Optimization, extended to an adaptive variant. Team of 3.</p>
         <a class="card-link" href="https://github.com/LhyJason/2023-Undergraduate-Mathematical-Contest-in-Modeling-CUMCM-" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+      <div class="card wip">
+        <h3>cc-pet: A Desktop Pet for Claude Code</h3>
+        <div class="yr">2026 · personal tool</div>
+        <div class="tags"><span class="tag">Claude Code</span><span class="tag">plugin</span></div>
+        <p>A small Claude Code mod that drives a desktop pet from session events: it reacts while the agent works, when a task finishes or fails, and as usage limits run down. Adapted from the open-source dsh-pet.</p>
+        <span class="card-note">Private · no release planned for now</span>
       </div>
     </div>
   </section>
@@ -462,6 +478,10 @@
       <a class="chip" href="mailto:hanyliu@umich.edu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
         hanyliu@umich.edu
+      </a>
+      <a class="chip" href="mailto:hanyliuwork@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        hanyliuwork@gmail.com (alternate)
       </a>
       <a class="chip" href="https://github.com/LhyJason" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
