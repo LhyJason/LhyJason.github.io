@@ -273,11 +273,11 @@
     <div class="prose">
       <p>I'm drawn to systems where many agents interact and the interesting behavior lives in the aggregate — markets, power grids, groups making decisions. A lot of my research is about building faithful simulations of those systems, then designing machine-learning methods that can tell honest signal from adversarial noise.</p>
       <p>Right now, in the Strategic Reasoning Group at Michigan, that means modeling wash trading inside an agent-based limit-order-book simulator and building detectors that hold up when the adversary adapts. Earlier work took me through deep time-series forecasting and fairness-aware group decision-making. The thread connecting them is reliability: I care less about the headline accuracy number than about whether a method survives contact with the real, messy world.</p>
-      <p>My path here spans two continents: I studied applied statistics at Anhui University before transferring to Stony Brook to finish my B.S. in applied mathematics and statistics. I'm applying to CS PhD programs for Fall 2027, and outside of research you'll usually find me <a href="#" data-goto="life">behind a camera or on a badminton court</a>.</p>
+      <p>My path here spans two continents: I studied applied statistics at Anhui University, then spent my final year at Stony Brook through the two universities' joint program, earning a B.S. from each. I'm applying to CS PhD programs for Fall 2027, and outside of research you'll usually find me <a href="#" data-goto="life">behind a camera or on a badminton court</a>.</p>
     </div>
     <div class="currently">
       <h3>Currently</h3>
-      <p>Building a multi-channel wash-trading detector in the Strategic Reasoning Group · running 100k-run simulation sweeps on Michigan's Great Lakes HPC cluster · writing up my first-author paper on market pathologies.</p>
+      <p>Building a multi-channel wash-trading detector in the Strategic Reasoning Group · running 100k-run simulation sweeps on Michigan's Great Lakes HPC cluster · writing up my first-author paper on market pathologies · extending Elicitor to user-defined domains and importance weights for its next release.</p>
     </div>
   </section>
 
@@ -286,6 +286,7 @@
     <span class="eyebrow">News</span>
     <h2 class="sec-title">Recent updates</h2>
     <ul class="news">
+      <li><span class="news-date">Nov 2026</span><span>Released <a href="https://pypi.org/project/elicitor/" target="_blank" rel="noopener">Elicitor 0.1.0</a> on PyPI, alongside <a href="https://github.com/LhyJason/elicitor-distill" target="_blank" rel="noopener">Elicitor-Distill</a>, which shrinks the agent's 32B belief updater to a 1.7B model that runs on a laptop GPU.</span></li>
       <li><span class="news-date">Oct 2026</span><span>Applying to CS PhD programs for Fall 2027.</span></li>
       <li><span class="news-date">Apr 2026</span><span>Joined the Strategic Reasoning Group at the University of Michigan as a graduate researcher, working on wash-trading simulation and detection.</span></li>
       <li><span class="news-date">Aug 2025</span><span>Started my M.S. in Data Science at the University of Michigan.</span></li>
@@ -368,10 +369,18 @@
     <div class="projects">
       <div class="card">
         <h3>Elicitor: Clarifying Questions by Expected Information Gain</h3>
-        <div class="yr">2026</div>
+        <div class="yr">2026 · v0.1.0 on PyPI</div>
         <div class="tags"><span class="tag">LLM agents</span><span class="tag">Bayesian inference</span><span class="tag">preference elicitation</span></div>
-        <p>An LLM agent that keeps a Bayesian belief over a user's preferences and picks each clarifying question by expected information gain. In a pre-registered study of 8,160 dialogues on open models, a sampling-based EIG variant cut constraint violations from 1.24 to 0.34. Builds on an EECS 545 team project on proactive user-profile inference.</p>
+        <p>An LLM agent that keeps a Bayesian belief over a user's preferences and picks each clarifying question by expected information gain. In a pre-registered study of 8,160 dialogues on open models, a sampling-based EIG variant cut constraint violations from 1.24 to 0.34. Released on PyPI (<code>pip install elicitor</code>) with a Session API for driving a dialogue from your own code. Builds on an EECS 545 team project on proactive user-profile inference.</p>
         <a class="card-link" href="https://github.com/LhyJason/elicitor" target="_blank" rel="noopener">View on GitHub →</a>
+        <a class="card-link" href="https://pypi.org/project/elicitor/" target="_blank" rel="noopener">View on PyPI →</a>
+      </div>
+      <div class="card">
+        <h3>Elicitor-Distill: Small Models for the Updater and Judge</h3>
+        <div class="yr">2026</div>
+        <div class="tags"><span class="tag">distillation</span><span class="tag">LoRA</span><span class="tag">small models</span></div>
+        <p>Distills Elicitor's 32B belief updater and 70B judge into LoRA-fine-tuned Qwen3 students of 0.6B to 4B. With hypotheses frozen before any test data was read, the 1.7B updater is non-inferior to its teacher end to end on 48 held-out simulated users, serves 9.8× as many requests per second in a sixth of the memory, and runs the interactive demo on a 6 GB laptop GPU.</p>
+        <a class="card-link" href="https://github.com/LhyJason/elicitor-distill" target="_blank" rel="noopener">View on GitHub →</a>
       </div>
       <div class="card">
         <h3>Serverless Market Data Pipeline on AWS</h3>
@@ -508,7 +517,7 @@
 <footer>
   <div class="wrap footer-inner">
     <span>© 2026 Hanyang Liu</span>
-    <span>Built for the Fall 2027 PhD cycle · updated Oct 2026</span>
+    <span>Built for the Fall 2027 PhD cycle · updated Dec 2026</span>
   </div>
 </footer>
 
